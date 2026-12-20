@@ -7,3 +7,12 @@ dist/
 test-results/
 playwright-report/
 .aws/
+
+# Local project reference
+/DEMO_SCRIPT.md
+/PROGRESS.md
+/SECURITY_AUDIT.md
+/outputs/secret-santa-sorted-150-second-*.md
+/outputs/secret-santa-sorted-150-second-*.pdf
+/outputs/secret-santa-sorted-project-report.md
+/outputs/secret-santa-sorted-project-report.pdf
